@@ -61,7 +61,7 @@
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
           "min_clearance": 0.3,
-          "min_island_area": 10.0,
+          "min_island_area": 9.99999999996,
           "min_thickness": 0.25,
           "pad_connection": 1,
           "remove_islands": 0,
@@ -666,12 +666,24 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
         }
       ],
       "filter_string": "",
-      "group_symbols": true,
+      "group_symbols": false,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -716,7 +728,7 @@
         "uuid": "cceb4f8f-a2ca-4daa-bc25-a7d6f208e632"
       }
     ],
-    "used_designators": "R_BOOT2-4,R_ANT2,C_ANT3-4,P1,L1,SW_BOOT2-3,SW_EN2-3,R3-6,R_EN2-3,C2_2,U1-4,C1-4,X2,R90.9k1,C_BULK2-3,C_DEC5-8,J_ANT2,J4-5,C_XTAL3-4,J_USB2,#PWR1-10,#PWR18,#PWR34,#PWR47-64,R_TACH2,C_EN2-3,R_PULL_LIGHT2",
+    "used_designators": "R_BOOT2-4,J_I2C2_RTC1,C_EN2-3,R_PULL_LIGHT2,P1,L1,SW_BOOT2-3,SW_EN2-3,C1-4,R3-7,R_EN1-3,R90.9k1,X2,C_ANT3-4,R_ANT2,J_ANT2,J4-5,C_DEC5-8,C_BULK2-3,C_XTAL3-4,J_USB2,#PWR1-13,#PWR18,#PWR34,#PWR47-64,R_TACH2,D1,C2_2,U1-4",
     "variants": []
   },
   "sheets": [

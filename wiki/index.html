@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гроубокс — Wiki платы и спецификация (BOM)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-badge">PCB</span>
+        <div>
+          <h1 class="brand-title">Контроллер гроубокса</h1>
+          <p class="brand-subtitle">Локальная wiki: схема узлов, фото и BOM</p>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Разделы сайта">
+        <a href="#overview">Обзор</a>
+        <a href="#board-map">Элементы платы</a>
+        <a href="#bom-section">Компоненты (BOM)</a>
+        <a href="#datasheets">Даташиты</a>
+      </nav>
+
+      <button id="theme-toggle" class="btn btn-ghost" type="button" aria-label="Переключить тему">
+        <span id="theme-icon" aria-hidden="true">🌙</span>
+        <span class="theme-label">Тема</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Обзор и галерея -->
+    <section id="overview" class="section">
+      <div class="overview-grid">
+        <div class="card overview-info">
+          <span class="eyebrow">ESP32-C3-WROOM-02 · 12V / 5V / 3.3V</span>
+          <h2>Плата управления гроубоксом</h2>
+          <p class="lead">
+            Контроллер для автоматизации освещения, полива, вентиляции, увлажнения и мониторинга климата
+            на базе микроконтроллера ESP32-C3 с Wi-Fi и BLE.
+          </p>
+
+          <div class="stats-grid" id="summary-stats">
+            <div class="stat-box">
+              <span class="stat-value" id="stat-bom-rows">—</span>
+              <span class="stat-label">позиций в BOM</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value" id="stat-bom-pcs">—</span>
+              <span class="stat-label">деталей на плате</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value" id="stat-periph">—</span>
+              <span class="stat-label">модулей периферии</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value" id="stat-datasheets">—</span>
+              <span class="stat-label">PDF-даташитов</span>
+            </div>
+          </div>
+
+          <div class="meta-note">
+            <span>Источник спецификации: <strong id="bom-source">BOM_Попытка в гроубокс.xlsx</strong></span>
+            <span>Синхронизация: <strong id="bom-updated">—</strong></span>
+          </div>
+        </div>
+
+        <figure class="card photo-card">
+          <button type="button" class="image-zoom-btn" data-zoom-src="img/product.jpeg" data-zoom-caption="Гроубокс в сборе с установленной платой управления">
+            <img src="img/product.jpeg" alt="Гроубокс в сборе с установленной платой управления">
+            <span class="zoom-hint">🔍 Увеличить фото</span>
+          </button>
+          <figcaption>Готовый гроубокс в сборе (плата закреплена на левой стенке корпуса)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Интерактивная карта платы -->
+    <section id="board-map" class="section">
+      <div class="section-head">
+        <div>
+          <h2>Интерактивная карта элементов платы</h2>
+          <p class="section-desc">Нажмите на маркер на плате, чтобы посмотреть описание узла, список деталей и перейти к нему в BOM.</p>
+        </div>
+        <div class="map-controls">
+          <label class="toggle-chip">
+            <input type="checkbox" id="toggle-markers" checked>
+            <span>Показывать маркеры</span>
+          </label>
+          <button type="button" class="btn btn-outline" data-zoom-src="img/board.png" data-zoom-caption="3D-рендер печатной платы контроллера гроубокса">
+            🔍 Открыть рендер крупно
+          </button>
+        </div>
+      </div>
+
+      <div class="legend-bar" id="map-legend" role="group" aria-label="Фильтр узлов на плате">
+        <button type="button" class="legend-btn active" data-map-filter="all">Все узлы</button>
+        <button type="button" class="legend-btn" data-map-filter="mcu"><span class="dot dot-mcu"></span>Контроллер и отладка</button>
+        <button type="button" class="legend-btn" data-map-filter="power"><span class="dot dot-power"></span>Питание</button>
+        <button type="button" class="legend-btn" data-map-filter="load"><span class="dot dot-load"></span>Силовые каналы 12V</button>
+        <button type="button" class="legend-btn" data-map-filter="sensor"><span class="dot dot-sensor"></span>Датчики и I2C</button>
+      </div>
+
+      <div class="board-layout">
+        <div class="card board-stage-wrap">
+          <div class="board-stage" id="board-stage">
+            <img src="img/board.png" alt="3D-рендер печатной платы" id="board-image">
+            <div class="hotspots-layer" id="hotspots-layer"></div>
+          </div>
+        </div>
+
+        <aside class="card detail-panel" id="hotspot-detail" aria-live="polite">
+          <div class="detail-empty">
+            <p class="detail-badge">Выберите элемент</p>
+            <h3>Кликните по маркеру на плате</h3>
+            <p>Здесь появятся назначение узла, перечень позиционных обозначений, подходящие компоненты из BOM и ссылка на документацию.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Таблицы BOM и периферии -->
+    <section id="bom-section" class="section">
+      <div class="section-head">
+        <div>
+          <h2>Спецификация компонентов (BOM)</h2>
+          <p class="section-desc">Данные синхронизированы из <code>BOM_Попытка в гроубокс.xlsx</code> (оба листа).</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Таблицы спецификации">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="bom">
+            Компоненты платы <span class="tab-count" id="tab-count-bom">0</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="peripherals">
+            Периферия и модули <span class="tab-count" id="tab-count-periph">0</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="card table-card">
+        <div class="toolbar">
+          <div class="search-wrap">
+            <input type="search" id="search-input" placeholder="Поиск по обозначению (Q1, J_FAN1, U2), названию, корпусу..." aria-label="Поиск по таблице">
+          </div>
+          <select id="category-filter" aria-label="Фильтр по категории">
+            <option value="all">Все категории</option>
+          </select>
+          <button type="button" id="reset-filters" class="btn btn-ghost" hidden>Сбросить фильтр</button>
+        </div>
+
+        <div class="table-responsive">
+          <table class="data-table" id="bom-table">
+            <thead id="table-head"></thead>
+            <tbody id="table-body"></tbody>
+          </table>
+        </div>
+        <div id="empty-state" class="empty-state" hidden>
+          По вашему запросу ничего не найдено.
+        </div>
+      </div>
+    </section>
+
+    <!-- Даташиты -->
+    <section id="datasheets" class="section">
+      <div class="section-head">
+        <div>
+          <h2>Документация (Datasheets)</h2>
+          <p class="section-desc">PDF-файлы из папки <code>datasheet/</code> для применённых на плате микросхем и деталей.</p>
+        </div>
+      </div>
+      <div class="datasheets-grid" id="datasheets-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Проект «Попытка в гроубокс» · Локальная Wiki</span>
+      <span>Обновление BOM: <code>python3 wiki/scripts/sync_bom.py</code></span>
+    </div>
+  </footer>
+
+  <!-- Модальное окно просмотра изображений -->
+  <dialog id="image-lightbox" class="lightbox">
+    <div class="lightbox-content">
+      <div class="lightbox-bar">
+        <span id="lightbox-caption"></span>
+        <button type="button" id="lightbox-close" class="btn btn-ghost" aria-label="Закрыть просмотр">✕</button>
+      </div>
+      <img id="lightbox-img" src="" alt="">
+    </div>
+  </dialog>
+
+  <script src="data/bom-data.js"></script>
+  <script src="data/board-hotspots.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
