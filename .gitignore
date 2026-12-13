@@ -1,0 +1,13 @@
+# KiCad lock and backup files
+~*.lck
+*.lck
+*.bak
+*-backups/
+_restore_backup_*/
+
+# Local history and IDE caches
+.history/
+
+# OS metadata
+.DS_Store
+Thumbs.db
