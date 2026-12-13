@@ -1,0 +1,142 @@
+** Drc report for Попытка в гроубокс.kicad_pcb **
+** Created on 2026-11-17T23:36:48 **
+** Report includes: Errors **
+
+** Found 32 DRC violations **
+[clearance]: Clearance violation ( clearance 0.2500 mm; actual 0.2000 mm)
+    Local override; error
+    @(20.0450 mm, 59.5700 mm): Pad B12 [GND] of J4 on F.Cu
+    @(20.0450 mm, 60.3700 mm): Pad A4 [unconnected-(J4-VBUS-PadA4)_3] of J4 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2500 mm; actual 0.2000 mm)
+    Local override; error
+    @(20.0450 mm, 60.3700 mm): Pad B9 [unconnected-(J4-VBUS-PadA4)_2] of J4 on F.Cu
+    @(20.0450 mm, 59.5700 mm): Pad B12 [GND] of J4 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2500 mm; actual 0.2000 mm)
+    Local override; error
+    @(20.0450 mm, 60.3700 mm): Pad B9 [unconnected-(J4-VBUS-PadA4)_2] of J4 on F.Cu
+    @(20.0450 mm, 59.5700 mm): Pad A1 [GND] of J4 on F.Cu
+[shorting_items]: Items shorting two nets (nets unconnected-(J4-VBUS-PadA4)_2 and unconnected-(J4-VBUS-PadA4)_3)
+    Local override; error
+    @(20.0450 mm, 60.3700 mm): Pad B9 [unconnected-(J4-VBUS-PadA4)_2] of J4 on F.Cu
+    @(20.0450 mm, 60.3700 mm): Pad A4 [unconnected-(J4-VBUS-PadA4)_3] of J4 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2500 mm; actual 0.2000 mm)
+    Local override; error
+    @(20.0450 mm, 66.0700 mm): Pad B1 [GND] of J4 on F.Cu
+    @(20.0450 mm, 65.2700 mm): Pad B4 [unconnected-(J4-VBUS-PadA4)] of J4 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2500 mm; actual 0.2000 mm)
+    Local override; error
+    @(20.0450 mm, 66.0700 mm): Pad A12 [GND] of J4 on F.Cu
+    @(20.0450 mm, 65.2700 mm): Pad B4 [unconnected-(J4-VBUS-PadA4)] of J4 on F.Cu
+[shorting_items]: Items shorting two nets (nets unconnected-(J4-VBUS-PadA4)_1 and unconnected-(J4-VBUS-PadA4))
+    Local override; error
+    @(20.0450 mm, 65.2700 mm): Pad A9 [unconnected-(J4-VBUS-PadA4)_1] of J4 on F.Cu
+    @(20.0450 mm, 65.2700 mm): Pad B4 [unconnected-(J4-VBUS-PadA4)] of J4 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2500 mm; actual 0.2000 mm)
+    Local override; error
+    @(20.0450 mm, 65.2700 mm): Pad A9 [unconnected-(J4-VBUS-PadA4)_1] of J4 on F.Cu
+    @(20.0450 mm, 66.0700 mm): Pad B1 [GND] of J4 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2500 mm; actual 0.2000 mm)
+    Local override; error
+    @(20.0450 mm, 65.2700 mm): Pad A9 [unconnected-(J4-VBUS-PadA4)_1] of J4 on F.Cu
+    @(20.0450 mm, 66.0700 mm): Pad A12 [GND] of J4 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2500 mm; actual 0.2000 mm)
+    Local override; error
+    @(20.0450 mm, 59.5700 mm): Pad A1 [GND] of J4 on F.Cu
+    @(20.0450 mm, 60.3700 mm): Pad A4 [unconnected-(J4-VBUS-PadA4)_3] of J4 on F.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(98.9500 mm, 51.9000 mm): PTH pad 19 [GND] of U3
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(97.8500 mm, 51.9000 mm): PTH pad 19 [GND] of U3
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(99.5000 mm, 52.4500 mm): PTH pad 19 [GND] of U3
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(98.4000 mm, 52.4500 mm): PTH pad 19 [GND] of U3
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(97.3000 mm, 52.4500 mm): PTH pad 19 [GND] of U3
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(98.9500 mm, 53.0000 mm): PTH pad 19 [GND] of U3
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(97.8500 mm, 53.0000 mm): PTH pad 19 [GND] of U3
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(99.5000 mm, 53.5500 mm): PTH pad 19 [GND] of U3
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(98.4000 mm, 53.5500 mm): PTH pad 19 [GND] of U3
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(97.3000 mm, 53.5500 mm): PTH pad 19 [GND] of U3
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(98.9500 mm, 54.1000 mm): PTH pad 19 [GND] of U3
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(97.8500 mm, 54.1000 mm): PTH pad 19 [GND] of U3
+[invalid_outline]: Board has malformed outline (not a closed shape)
+    Local override; error
+    @(12.0400 mm, 35.0000 mm): Segment of J1 on Edge.Cuts
+    @(12.0400 mm, 35.0000 mm): Segment of J1 on Edge.Cuts
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.5000 mm, 12.5000 mm): Zone 'gnd' [GND] on B.Cu, priority 0
+    @(40.0000 mm, 79.0000 mm): PTH pad 2 [GND] of J_I2C1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)
+    Local override; error
+    @(12.5000 mm, 12.5000 mm): Zone 'gnd_1' [GND] on F.Cu, priority 1
+    @(40.0000 mm, 79.0000 mm): PTH pad 2 [GND] of J_I2C1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.5000 mm, 12.5000 mm): Zone 'gnd_1' [GND] on F.Cu, priority 1
+    @(54.2500 mm, 79.0250 mm): PTH pad 2 [GND] of J_I2C2
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.5000 mm, 12.5000 mm): Zone 'gnd_1' [GND] on F.Cu, priority 1
+    @(20.0450 mm, 59.5700 mm): Pad B12 [GND] of J4 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.5000 mm, 12.5000 mm): Zone 'gnd_1' [GND] on F.Cu, priority 1
+    @(20.0450 mm, 66.0700 mm): Pad B1 [GND] of J4 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.5000 mm, 12.5000 mm): Zone 'gnd_1' [GND] on F.Cu, priority 1
+    @(20.0450 mm, 66.0700 mm): Pad A12 [GND] of J4 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.5000 mm, 12.5000 mm): Zone 'gnd_1' [GND] on F.Cu, priority 1
+    @(20.0450 mm, 59.5700 mm): Pad A1 [GND] of J4 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(20.0450 mm, 60.3700 mm): Pad B9 [unconnected-(J4-VBUS-PadA4)_2] of J4 on F.Cu
+    @(20.0450 mm, 60.3700 mm): Pad A4 [unconnected-(J4-VBUS-PadA4)_3] of J4 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(20.0450 mm, 65.2700 mm): Pad B4 [unconnected-(J4-VBUS-PadA4)] of J4 on F.Cu
+    @(20.0450 mm, 65.2700 mm): Pad A9 [unconnected-(J4-VBUS-PadA4)_1] of J4 on F.Cu
+
+** Found 2 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(12.5000 mm, 12.5000 mm): Zone 'gnd_1' [GND] on F.Cu, priority 1
+    @(12.5000 mm, 12.5000 mm): Zone 'gnd_1' [GND] on F.Cu, priority 1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.1500 mm, 51.0000 mm): Pad 2 [+3.3V] of U2 on F.Cu
+    @(65.8500 mm, 51.0000 mm): Pad 2 [+3.3V] of U2 on F.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
